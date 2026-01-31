@@ -1,0 +1,461 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+.container{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(15, 6, 6);
+}
+
+.container nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%; 
+    border-bottom: 0.01px solid white;
+   
+}
+
+.container nav .logo{
+    font-size: 50px;   
+    padding-left: 40px;
+
+}
+
+.container nav .logo a i{
+       font-size: 60px;
+}
+.container nav .logo a{
+    color: white;
+    text-decoration: none;
+    font-family: Brush Script MT;
+}
+
+nav ul{
+    display: inline-flex;
+    margin-right:  60px;
+    
+}
+
+nav ul li{
+    margin: 30px;
+    list-style-type: none;
+    padding: 10px 20px;
+    background-color: #fff;
+    border-radius: 6px;
+}
+
+nav ul li a{
+    color: black;
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: none;  
+}
+
+.container .text{
+    background: url(picture/bg2.jpg)  no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 800px; /*300px*/
+    place-items: center;
+    padding-top: 100px;
+   
+    
+}
+
+
+.container .text .title{
+   
+   margin-bottom: 100px;
+   font-size: 60px;
+    color:  #fff;
+}
+
+.container .text button{
+    font-size: 30px;
+    padding: 20px 60px;
+    margin: 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;    
+}
+
+.container .text button:hover{
+    box-shadow: 0px 0px 10px rgba(255,255,255,0.5);
+}
+.searchbar{
+    margin-top: 30px;
+    display: flex;
+    width: 700px;
+    height: 50px;  
+    padding-left: 100px;
+}
+
+.searchbar .search{
+     width: 80%;   
+}
+
+.searchbar .search input{
+  width: 100%;
+  border: none;
+  padding: 20px;
+  border-radius: 40px;
+  font-size: 15px;
+  
+ 
+}
+.searchbar .icon{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   font-size: 30px;
+   float: inline-end;
+   border: none;  
+   padding: 11px;
+   border-radius: 50%;
+   position: absolute;
+   margin-left: 543px;
+   
+}
+
+.searchbar .icon:hover{
+    color: white;
+    font-weight: bold;
+    font-size:32px ;
+    background-color: rgb(110, 71, 71);
+    border: 2px solid white;
+    cursor: pointer;
+}
+
+.searchbar .search input:hover{
+        box-shadow: 0 0 6px rgba(225,255,255, 0.5);
+}
+
+.container .coffeepage{
+   /* background-color: rgb(134, 31, 31);*/
+    background: black;
+display: flex;
+flex-direction: column;
+   margin-top: 0;
+   width: 100%;
+   height: 800px;
+   
+
+}
+
+.container .coffeepage .coffeeshop{
+    background-color: aliceblue;
+    width: 50%;
+    font-size: 30px;
+}
+
+.container .coffeepage .coffeeshop h3{
+    padding-left: 200px;
+    font-size: 70px;
+    font-family: Brush Script MT;
+    letter-spacing: 4px;
+}
+
+.container .coffeepage .coffeeshop p{
+    padding: 20px;
+  
+
+}
+
+.container .coffeepage .bio{
+   
+    width: 700px;
+    height: 400px;
+   margin-left: 800px;
+
+}
+
+.container .coffeepage .bio h3{
+    padding-left: 200px;
+    font-size: 70px;
+    font-family: Brush Script MT;
+    letter-spacing: 4px;
+    color: #fff;
+}
+
+.container .coffeepage .bio p{
+     font-size:  20px;
+     padding: 30px;
+     color: #fff;
+}
+
+.container .coffeepage .bgimage{
+    display: flex;
+    
+    
+}
+
+.container .coffeepage .bgimage img{
+    margin-left: 50px;
+    
+}
+
+.container .coffeepage .headingtyping{
+
+   
+  margin-left: 150px;
+  font-size: 50px;
+  margin-top: 300px;
+  height: 100px;
+  line-height: 100px;
+ transform: typling;
+ border-right: 5px solid orange;
+ width: 0; /*then text is overflow then hidden the overflow*/
+ white-space: nowrap;
+ overflow: hidden;
+ animation: typing 6s steps(26, end) infinite forwards;
+ /* animation-name : typing;
+ animation-duration : 6s;
+ animation-timing-function : steps(26,26);
+ animation-fill-mode : forwards;
+ animation-iteration-count: infinite;
+ */
+}
+
+@keyframes typing{
+    0%{
+        width : 0;
+    }
+    50%{
+        width: 100%;
+    }
+}
+
+.container .coffeetype{
+    margin-top: 700px;
+   background: linear-gradient(90deg, #e3ffe7 0%, #d9e7ff 100%);
+   height: 1070px;
+  
+    
+
+}
+.container .coffeetype h2{
+    font-size: 60px;
+    text-align: center;
+    padding: 30px;
+    border: 2px solid grey;
+    background-color: rgb(21, 17, 17);
+    color: #fff;
+
+}
+.container .coffeetype .type{
+    width: 100%;
+    height: 100vh;
+
+
+}
+
+.container .coffeetype .type1{
+    display: flex;
+    justify-content: space-between;
+}
+.container .coffeetype .type1 img{
+    width: 900px;
+    height: 920px;
+    margin: 10px;
+  
+}
+
+.container .coffeetype .type1 ul{
+    margin-top: 10px;
+    margin-right: 60px;
+    padding: 5px;
+    width: 500px;
+    
+}
+
+.container .coffeetype .type1 ul li{
+    font-size: 20px;
+    margin-top: 10px;
+    padding: 10px;
+    padding-top: 14px;
+    list-style-type: none;
+    text-align: center;
+    background-color: rgb(16, 13, 13);
+    color: #fff;
+    border-radius: 10px;
+   
+}
+
+.container .coffeetype .type1 ul li:hover{
+      border-radius: 0px;
+      font-weight: bold;
+      box-shadow: 0px 0px 20px rgb(15, 7, 7);
+}
+
+.container .coffeetype .imageofcoffees{
+   margin-top: 200px;
+   display: flex;
+
+}
+
+.container .coffeetype .imageofcoffees .quotes{
+    background-color: black;
+    width: 300px;
+}
+.container .coffeetype .imageofcoffees .quotes img{
+    position: absolute;
+}
+
+.container .coffeetype .imageofcoffees .quotes p{
+  width: 100%;
+  position: relative;
+  padding: 40px;
+  line-height: 30px;
+  margin-right: 10px;
+  margin-top: 100px;
+  color: #fff;
+  
+}
+
+.container .coffeetype .imageofcoffees .imgs{
+      padding-left: 70px;
+       margin-left: 20px;
+       
+}
+
+.container .coffeetype .imageofcoffees .imgs img{
+    border-radius: 50%;
+    position: cover;
+}
+
+.container .coffeetype .imageofcoffees .imgs img:hover{
+    cursor: pointer;
+}
+
+.container .coffeetype .imageofcoffees .imgs img .img_1{
+  height: 100px;
+  width: 100px;
+} 
+
+footer{
+    position: absolute;
+    margin-top: 432px;
+    width: 100%;
+    height: 500px;
+    background: black;
+}
+
+footer .mainfooter{
+   color: #fff;
+   
+}
+
+footer .mainfooter .footercup{ 
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+footer .mainfooter .footercup img{
+    border-radius: 50%;
+    height: 200px;
+    width: 150px;
+    margin-top: 10px;
+    margin-right: 10px;
+    padding: 20px;
+    padding-bottom: 50px;
+    
+}
+
+footer .mainfooter .footercup .footerlogo{
+    font-size: 40px;
+    margin-top: 10px;
+    font-family: Brush Script MT;
+}
+
+footer .mainfooter .footercup .footerlogo h2{
+    font-family: Brush Script MT;
+    margin-left: 20px;
+}
+
+.mainfooter .footerflex{
+    display: flex;
+    justify-content: space-between;
+}
+
+.mainfooter .footerflex .footerinformation{
+    width: 50%;
+}
+
+.mainfooter .footerflex .footerinformation .nav ul{
+      display: flex;
+      justify-content: space-between;
+
+}
+
+.mainfooter .footerflex .footerinformation .nav ul li{
+    list-style-type: none;
+    padding: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.mainfooter .footerflex .footerinformation .nav ul li:hover{
+    text-decoration: underline;
+    color: rgb(142, 106, 38);
+    cursor: pointer;
+    
+}
+
+.footerinformation .sociallink ul {
+    margin-top: 20px;
+}
+
+.footerinformation .sociallink ul{
+    display: flex;
+}
+
+.footerinformation .sociallink ul li{
+    list-style-type: none;
+    font-size: 30px;
+    margin-left: 30px;
+}
+
+.footerinformation .sociallink ul li a i{
+   margin-left: 30px;
+   padding: 10px;
+   color: #fff;
+   background-color: gray;
+   border-radius: 50%;
+}
+.footerinformation .sociallink  i:hover{
+    color:rgb(208, 204, 212);
+    background-color: rgb(65, 17, 17);
+}
+
+.mainfooter .footerflex .footercontact{
+         background: rgb(208, 204, 212);
+        padding: 20px;
+        color: black;
+        border-radius: 6%;
+        margin: 10px;
+}
+
+.mainfooter .footerflex .footercontact h2{
+    font-size: 20px;
+}
+
+.footercontact .informationcontact .Phone,
+.footercontact .informationcontact .email,
+.footercontact .informationcontact .website{
+    display: flex;
+    margin: 10px;
+    padding: 2px;
+}
+
+.footercontact .informationcontact .Phone p,
+.footercontact .informationcontact .email p,
+.footercontact .informationcontact .website p{
+    padding-left: 20px;
+}
+
